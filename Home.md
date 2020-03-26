@@ -11,6 +11,8 @@ OpenFOAM:
 - creating grid with blockMesh: https://www.youtube.com/watch?v=Ds0eK1wXMks
 1. mesh generation and conversion: https://www.openfoam.com/documentation/user-guide/mesh.php
 - mergePatchPairs with blockMesh: https://www.cfd-online.com/Forums/openfoam-meshing/90357-mergepatchpairs-blockmesh.html
+*"Internal faces between blocks (which won't be receiving boundary conditions) don't get assigned as patches - they are simply ignored, and OpenFoam will recognize them as simply being an interface between two blocks.
+The exception is when the two blocks use separate vertices to define overlapping faces - say, if you were to copy vertices 4, 5, 6, & 7 to vertices 12, 13, 14, & 15. THEN you would use mergePatchPairs to merge the faces (4 5 6 7) and (15 14 13 12)"*
 1. mergePatchPairs reducing a face: https://www.cfd-online.com/Forums/openfoam-meshing/202470-mergepatchpairs-reducing-face-less-than-3-points.html
 2. mergePatchPairs error: https://www.cfd-online.com/Forums/openfoam-meshing/82736-mergepatchpairs-error-please-help-me-out.html
 3. mergePatchPairs FATAL ERROR: https://www.cfd-online.com/Forums/openfoam-meshing/71875-fatal-error-face-6-patch-2-does-not-have-neighbour-cell-face-4-8-9-21-20-a.html
