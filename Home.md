@@ -2,6 +2,8 @@ Welcome to the aerosolved wiki!
 
 Here below a short list of some useful links about OpenFOAM & related issues.
 
+Join aerosolved-pijet at the following meeting url:  https://meet.google.com/rdf-crqy-pkb
+
 OpenFOAM:
 
 - installing OpenFOAM: https://openfoamwiki.net/index.php/Installation
