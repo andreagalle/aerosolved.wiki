@@ -26,6 +26,7 @@ https://www.cfd-online.com/Forums/openfoam-meshing/71875-fatal-error-face-6-patc
 - standard BCs: https://www.openfoam.com/documentation/user-guide/standard-boundaryconditions.php
 1. boundary mesh type: https://www.openfoam.com/documentation/guides/latest/doc/guide-bcs-derived-wall.html#sec-bcs-derived-wall-turbulence
 2. patch types in OpenFOAM: https://www.openfoam.com/documentation/user-guide/boundaries.php#x12-380004.2
+- free jet simulation : https://www.cfd-online.com/Forums/openfoam-solving/80121-free-jet-simulation.html
 - PP output.foam in Paraview: https://www.youtube.com/watch?v=8J59CpaYnVc
 1. https://www.cfd-online.com/Forums/paraview/109190-questions-about-paraview-show-parallel-run-openfoam.html
 2. https://www.cfd-online.com/Forums/openfoam-installation/219109-paraview-5-7-0-openfoam-v1906-windows.html
