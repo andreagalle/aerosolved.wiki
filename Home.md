@@ -30,6 +30,7 @@ https://www.cfd-online.com/Forums/openfoam-meshing/71875-fatal-error-face-6-patc
 3. inletOutlet BC value meaning: https://www.cfd-online.com/Forums/openfoam-solving/60337-questions-about-inletoutlet-outletinlet-boundary-conditions.html
 4. inletOutlet BC: https://www.cfd-online.com/Forums/openfoam-solving/59287-inletoutlet.html
 5. internalField vs boundaryField: https://www.cfd-online.com/Forums/openfoam/84322-difference-between-internalfield-boundaryfield.html
+6. poiseuille inlet profile: https://www.cfd-online.com/Forums/openfoam/70700-poiseuilles-inlet-velocity-profile.html
 - free jet simulation : https://www.cfd-online.com/Forums/openfoam-solving/80121-free-jet-simulation.html
 1. lateral entrainment BSc: https://www.cfd-online.com/Forums/openfoam-solving/148969-bc-allows-entrainment-particular-direction.html
 - PP output.foam in Paraview: https://www.youtube.com/watch?v=8J59CpaYnVc
