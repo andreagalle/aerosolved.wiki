@@ -37,5 +37,6 @@ https://www.cfd-online.com/Forums/openfoam-meshing/71875-fatal-error-face-6-patc
 
 GitHub:
 
-- https://rogerdudler.github.io/git-guide/index.it.html
+- intro: https://rogerdudler.github.io/git-guide/index.it.html
+- mastering Markdown: https://guides.github.com/features/mastering-markdown/
 
