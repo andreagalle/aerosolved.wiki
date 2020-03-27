@@ -10,6 +10,7 @@ OpenFOAM:
 - user guide OpenFOAM v1912: https://openfoam.com/documentation/guides/latest/doc/
 - getting started (lid driven cavity): https://www.youtube.com/watch?v=zWE8Gt1hbLY
 - linux guide OpenFOAM: https://cfd.direct/openfoam/linux-guide/
+- coding Style Guide: https://openfoam.org/dev/coding-style-guide/#sec-1-3
 - creating grid with blockMesh: https://www.youtube.com/watch?v=Ds0eK1wXMks
 1. mesh generation and conversion: https://www.openfoam.com/documentation/user-guide/mesh.php
 - mergePatchPairs with blockMesh: https://www.cfd-online.com/Forums/openfoam-meshing/90357-mergepatchpairs-blockmesh.html
